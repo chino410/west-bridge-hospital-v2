@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="West Bridge Hospital — Expert care, close to home.">
+  <title>West Bridge Hospital | Expert care, close to home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="emergency-bar">Medical emergency? Call <strong>999</strong> or go to your nearest A&amp;E. This website is not an emergency service.</div>
+  {% with messages = get_flashed_messages(with_categories=true) %}{% if messages %}<div class="flash-wrap">{% for category, message in messages %}<div class="flash {{ category }}" role="status">{{ message }}</div>{% endfor %}</div>{% endif %}{% endwith %}
+
+  <header class="header">
+    <a class="brand" href="#home" aria-label="West Bridge Hospital home">
+      <span class="brand-mark">WB</span>
+      <span>WEST BRIDGE<small>HOSPITAL</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#doctors">Find a Doctor</a>
+      <a href="#services">Services</a>
+      <a href="#patients">Patients &amp; Visitors</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-small" href="#appointment">Book Now</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">PRIVATE HEALTHCARE · WEST LONDON</p>
+        <h1>Private care<br>without the wait.</h1>
+        <p class="hero-copy">Thoughtful, consultant-led care with a personal approach. Speak with our team about your healthcare needs.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#appointment">Book an Appointment</a>
+          <a class="btn btn-outline" href="#doctors">Find a Doctor</a>
+          <a class="hero-link" href="#pricing">Explore pricing →</a>
+        </div>
+      </div>
+      <div class="hero-image" role="img" aria-label="Modern hospital reception"></div>
+    </section>
+
+    <section class="trust-strip" aria-label="Hospital highlights">
+      <div><strong>Consultant-led</strong><span>Care pathways</span></div>
+      <div><strong>Personal attention</strong><span>A considered approach</span></div>
+      <div><strong>24-hour opening</strong><span>Monday–Saturday · Closed Sunday</span></div>
+      <div><strong>Patient-focused</strong><span>Support at every step</span></div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-heading">
+        <div><p class="eyebrow">OUR SPECIALTIES</p><h2>Care that puts you first</h2></div>
+        <p>Explore the services proposed for West Bridge Hospital.</p>
+      </div>
+      <div class="cards" id="serviceCards">
+        <article class="service-card"><span class="service-icon">♡</span><h3>Cardiology</h3><p>Heart consultations and diagnostic investigations.</p></article>
+        <article class="service-card"><span class="service-icon">✚</span><h3>Orthopaedics</h3><p>Bone, joint and sports injury consultations.</p></article>
+        <article class="service-card"><span class="service-icon">✧</span><h3>Dermatology</h3><p>Skin-health consultations and procedures.</p></article>
+        <article class="service-card"><span class="service-icon">⌕</span><h3>Diagnostics &amp; Imaging</h3><p>MRI, CT, X-ray and ultrasound services.</p></article>
+        <article class="service-card"><span class="service-icon">✿</span><h3>Women's Health</h3><p>Gynaecology and women's health consultations.</p></article>
+        <article class="service-card"><span class="service-icon">＋</span><h3>General Surgery</h3><p>Consultant-led general surgical services.</p></article>
+        <article class="service-card"><span class="service-icon">◎</span><h3>Paediatrics</h3><p>Child and adolescent health consultations.</p></article>
+        <article class="service-card"><span class="service-icon">↗</span><h3>Physiotherapy</h3><p>Rehabilitation and movement support.</p></article>
+        <article class="service-card"><span class="service-icon">◷</span><h3>Health Screening</h3><p>Preventive health assessment enquiries.</p></article>
+        <article class="service-card"><span class="service-icon">☏</span><h3>Telehealth</h3><p>Remote consultations where available.</p></article>
+        <article class="service-card"><span class="service-icon">☼</span><h3>Mental Health</h3><p>Psychology and psychiatry service enquiries.</p></article>
+        <article class="service-card"><span class="service-icon">⌂</span><h3>ENT</h3><p>Ear, nose and throat consultations.</p></article>
+      </div>
+    </section>
+
+    <section class="feature-band">
+      <div><p class="eyebrow">YOUR NEXT STEP</p><h2>Start with a conversation.</h2><p>Tell us what you need and our team can help direct your enquiry to the appropriate service.</p><a class="btn" href="#appointment">Request an appointment</a></div>
+      <div class="feature-number"><strong>80</strong><span>Planned private beds<small>Proposed facility specification; verify before publication.</small></span></div>
+    </section>
+
+    <section class="section" id="doctors">
+      <div class="section-heading"><div><p class="eyebrow">OUR PEOPLE</p><h2>Meet the team</h2></div><p>Staff details can be expanded as profiles are confirmed.</p></div>
+      <h3 class="group-title">Doctors &amp; clinical team</h3>
+      <div class="people-grid">
+        <article class="person-card"><div class="avatar">S</div><h3>Dr. Steven</h3><p>Doctor profile</p><small>Specialty and credentials to be confirmed</small></article>
+        <article class="person-card"><div class="avatar">K</div><h3>Dr. Ken</h3><p>Doctor profile</p><small>Specialty and credentials to be confirmed</small></article>
+        <article class="person-card"><div class="avatar">B</div><h3>Bill</h3><p>Clinical team profile</p><small>Professional title and role to be confirmed</small></article>
+      </div>
+      <h3 class="group-title">Nursing team</h3>
+      <div class="name-chips"><span>Seraphine</span><span>Nancy</span><span>Oliver</span><span>Ulrich</span><span>Susan</span><span>More team members</span></div>
+      <p class="notice">Please verify each person's role, qualifications, professional registration and permission to publish their details before launch.</p>
+    </section>
+
+    <section class="section soft-section" id="appointment">
+      <div class="section-heading"><div><p class="eyebrow">TAKE THE NEXT STEP</p><h2>Request an appointment</h2></div><p>Send a non-urgent enquiry to the hospital team.</p></div>
+      <form class="form appointment-form" id="appointmentForm" method="post" action="{{ url_for('appointment_request') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+        <div class="form-grid">
+          <label>Full name<input type="text" name="name" autocomplete="name" required maxlength="100"></label>
+          <label>Email address<input type="email" name="email" autocomplete="email" required maxlength="150"></label>
+          <label>Telephone number<input type="tel" name="phone" autocomplete="tel" required maxlength="40"></label>
+          <label>Service or specialty<select name="service" required><option value="">Choose a service</option><option>Cardiology</option><option>Orthopaedics</option><option>Dermatology</option><option>Diagnostics & Imaging</option><option>Women's Health</option><option>General Surgery</option><option>Paediatrics</option><option>Physiotherapy</option><option>Health Screening</option><option>Telehealth</option><option>Other / not sure</option></select></label>
+          <label>Preferred date<input type="date" name="date" id="preferredDate" required></label>
+          <label>Preferred contact method<select name="contactMethod"><option>Email</option><option>Telephone</option></select></label>
+        </div>
+        <label>Short message <span class="muted">(Do not include medical history or sensitive health details.)</span><textarea name="message" rows="4" maxlength="700" placeholder="Briefly tell us what appointment you are enquiring about."></textarea></label>
+        <button class="btn" type="submit">Send appointment request</button>
+        <p class="form-note" id="appointmentResult" aria-live="polite">Your request will be saved for administrator review. It is not a confirmed appointment. Do not include symptoms, medical history or sensitive health details.</p>
+      </form>
+    </section>
+
+    <section class="section" id="patients">
+      <p class="eyebrow">HERE TO HELP</p><h2>Patients &amp; Visitors</h2>
+      <div class="info-grid">
+        <article><h3>Before your visit</h3><p>Bring appointment correspondence and identification if requested. Follow only preparation instructions issued for your specific appointment.</p></article>
+        <article><h3>Visiting arrangements</h3><p>Visiting hours and visitor arrangements must be confirmed with the hospital before travelling.</p></article>
+        <article><h3>Access &amp; facilities</h3><p>Parking, step-free access, Wi-Fi and other facilities must be verified before being advertised as available.</p></article>
+        <article><h3>Medical emergencies</h3><p>This website is not an emergency service. Call 999 or attend your nearest A&amp;E in an emergency.</p></article>
+        <article><h3>Accessibility support</h3><p>If you need mobility, hearing, language or other assistance, contact the team before travelling. Availability must be confirmed.</p></article>
+        <article><h3>Payments &amp; insurance</h3><p>Ask for a written estimate and confirm any insurer authorisation before agreeing to treatment. Never send payment-card details through this website.</p></article>
+        <article><h3>Feedback &amp; complaints</h3><p>Use the contact form for general feedback. Do not include confidential clinical details or copies of medical records.</p></article>
+      </div>
+    </section>
+
+    <section class="section pricing-section" id="pricing">
+      <p class="eyebrow">CLEAR INFORMATION</p><h2>Pricing &amp; Insurance</h2>
+      <p>Request a written estimate before proceeding with private treatment.</p>
+      <div class="cards pricing-cards">
+        <article class="price-card"><h3>Health Screening</h3><strong>Price on request</strong><p>Ask the team for a current written quotation.</p><a href="#contact">Request a quote →</a></article>
+        <article class="price-card"><h3>Cataract Consultation</h3><strong>Price on request</strong><p>Procedure and lens costs require individual assessment.</p><a href="#contact">Request a quote →</a></article>
+        <article class="price-card"><h3>Orthopaedic Consultation</h3><strong>Price on request</strong><p>A written estimate depends on the agreed care plan.</p><a href="#contact">Request a quote →</a></article>
+      </div>
+      <p class="notice">Bupa, AXA Health, Aviva, Vitality and WPA were mentioned in the concept only. Do not display them as partners unless agreements are confirmed in writing.</p>
+    </section>
+
+    <section class="feature-band about-band" id="about">
+      <div><p class="eyebrow">ABOUT WEST BRIDGE</p><h2>Expert care, close to home.</h2><p>A proposed private hospital concept for West London, built around clear communication and a personal patient experience.</p></div>
+      <div class="about-copy"><h3>Quality &amp; regulation</h3><p>CQC registration and inspection ratings must be checked against the official register. This draft does not claim a CQC rating.</p></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div><p class="eyebrow">GET IN TOUCH</p><h2>Contact West Bridge Hospital</h2><p>For general, non-urgent enquiries, contact our team.</p><p class="contact-email"><strong>Email</strong><br><a href="mailto:westbridgehospital@protonmail.com">westbridgehospital@protonmail.com</a></p><p><strong>Telephone:</strong> To be confirmed</p><p><strong>Opening hours:</strong> 24 hours a day, Monday to Saturday. Closed Sunday. Specific service availability must be confirmed.</p><p><strong>Location:</strong> West London, United Kingdom<br><span class="muted">Full postal address to be confirmed.</span></p></div>
+      <form class="form" id="contactForm" method="post" action="{{ url_for('contact_message') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+        <h3>Send a message</h3>
+        <label>Your name<input name="name" required maxlength="100"></label>
+        <label>Email address<input type="email" name="email" required maxlength="150"></label>
+        <label>Subject<input name="subject" required maxlength="120"></label>
+        <label>Message<textarea name="message" rows="5" required maxlength="1000"></textarea></label>
+        <button class="btn" type="submit">Send message</button>
+        <p class="form-note" id="contactResult" aria-live="polite">Your message will be saved for administrator review. Do not send medical records, passwords or payment-card details through this form.</p>
+      </form>
+    </section>
+
+    <section class="section extra-section">
+      <div class="info-grid">
+        <article><p class="eyebrow">HEALTH HUB</p><h3>Health information</h3><p>Clinically reviewed articles and videos can be added here after approval by qualified healthcare professionals.</p></article>
+        <article><p class="eyebrow">CAREERS</p><h3>Work with us</h3><p>For general recruitment enquiries, email <a href="mailto:westbridgehospital@protonmail.com">westbridgehospital@protonmail.com</a>.</p></article>
+        <article><p class="eyebrow">PATIENT PORTAL</p><h3>Secure patient access</h3><p>A patient portal is not connected in this version. Do not enter passwords or personal medical information here.</p></article>
+        <article><p class="eyebrow">PRIVACY</p><h3>Your information</h3><p>This prototype stores only basic appointment/contact enquiries in a local SQLite database. Do not submit health records or sensitive clinical information. Review privacy and data protection requirements before launch.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div><a class="brand brand-light" href="#home"><span class="brand-mark">WB</span><span>WEST BRIDGE<small>HOSPITAL</small></span></a><p>Expert care, close to home.</p></div>
+      <div><h3>Explore</h3><a href="#services">Services</a><a href="#doctors">Find a Doctor</a><a href="#patients">Patients &amp; Visitors</a></div>
+      <div><h3>Contact</h3><a href="mailto:westbridgehospital@protonmail.com">westbridgehospital@protonmail.com</a><p>Telephone: to be confirmed</p><p>West London, United Kingdom</p></div>
+      <div><h3>Information</h3><a href="#about">About us</a><a href="#pricing">Pricing</a><a href="#contact">Feedback &amp; complaints</a><a href="{{ url_for('admin_login') }}">Administrator</a></div>
+    </div>
+    <div class="footer-bottom">© <span id="year"></span> West Bridge Hospital. Website concept — verify all details and credentials before public launch.</div>
+  </footer>
+
+  <button class="chat-launch" id="chatLaunch" aria-label="Open Bridget assistant">Chat with Bridget</button>
+  <section class="chat-panel" id="chatPanel" aria-label="Bridget virtual assistant" hidden>
+    <div class="chat-header"><div><strong>Bridget</strong><small>West Bridge Hospital AI assistant demo</small></div><button id="chatClose" aria-label="Close chat">×</button></div>
+    <div class="chat-warning">I’m an AI assistant, not a clinician. Do not share medical records, passwords or payment details. Emergencies: call 999.</div>
+    <div class="chat-messages" id="chatMessages" aria-live="polite"><p class="bot-message">Hello, I’m Bridget, the West Bridge Hospital AI assistant. I can help with general website information. What would you like to know?</p></div>
+    <form id="chatForm" class="chat-form"><label class="sr-only" for="chatInput">Your message</label><input id="chatInput" maxlength="800" placeholder="Type your question…" required><button class="btn btn-small">Send</button></form>
+  </section>
+
+  <script>window.WB_CSRF_TOKEN = {{ csrf_token|tojson }};</script>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
